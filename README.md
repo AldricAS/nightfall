@@ -113,7 +113,7 @@ Edit `~/.config/starship.toml` — full documentation available at [starship.rs/
 
 ---
 
-## 🗑️ Uninstall / Revert to Bash
+## 🗑️ Uninstall
 
 ```bash
 bash uninstall.sh
